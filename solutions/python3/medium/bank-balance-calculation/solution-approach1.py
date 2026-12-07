@@ -7,6 +7,11 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-07, 04:10 p.m.
+# Technique   conditional-arithmetic-logic
+# Time        O(1)
+# Space       O(1)
+# Insight     The program calculates the final bank balance by applying conditional logic to handle various combinations of deposit and withdrawal amounts.
+# Pitfalls    (1) The output format requires an exact string match including the dollar sign, which is sensitive to spacing and punctuation.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
