@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-09, 02:29 p.m.
+# Technique   linear-scan-filter-aggregation
+# Time        O(n)
+# Space       O(n)
+# Insight     The algorithm iterates through the input array once, identifying elements divisible by the divisor to compute the filtered list, count, and sum simultaneously.
+# Interview   Before: "How would you extract, count, and sum elements divisible by k in one pass?" After: "I iterate through the array once, maintaining a running sum and count while appending matches to a new list, achieving O(n) time and O(n) space complexity."
+# Pitfalls    (1) The code assumes the divisor is non-zero, as division by zero will raise a ZeroDivisionError.  (2) The output format requires specific string literals that must match the problem statement exactly to pass automated tests.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
