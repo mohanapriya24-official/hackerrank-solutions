@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-10, 01:43 p.m.
+# Technique   running-maximum-counter
+# Time        O(N)
+# Space       O(N)
+# Insight     The algorithm maintains a running maximum and increments the counter whenever the current element strictly exceeds the previous maximum encountered.
+# Interview   Before: "How do you count elements greater than all predecessors?" After: "I track the running maximum in O(N) time and O(N) space. Since the first element is always greater than the initial zero, it is correctly included in the count."
+# Pitfalls    (1) The code initializes max1 to 0, which fails if all array elements are negative.  (2) The problem statement does not define an Invalid output, but the code prints it if the count remains zero.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
