@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-12, 02:39 p.m.
+# Technique   nested-list-validation-and-max
+# Time        O(N * M)
+# Space       O(N * M)
+# Insight     The implementation collects all semester marks into a nested list structure before validating the range and calculating the maximum for each semester.
+# Interview   Before: "How would you handle invalid input ranges while processing multiple semesters?" After: "I store all inputs first to validate the entire dataset in O(N * M) time, ensuring that if any mark falls outside the 0-100 range, the program correctly flags it instead of outputting partial results."
+# Pitfalls    (1) The code prints the error message only after reading all inputs, which may be unexpected if the user expects immediate termination upon entering an invalid mark.  (2) The logic assumes all inputs are provided sequentially as integers, which will raise a ValueError if non-numeric input is provided.  (3) The maximum mark calculation initializes at 0, which is correct for the 0-100 range but would fail if all marks were negative.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
